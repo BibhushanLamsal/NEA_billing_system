@@ -1,0 +1,59 @@
+/* Report Styles */
+.report-container {
+    padding: 2rem;
+}
+
+.report-container h2 {
+    text-align: center;
+    margin-bottom: 2rem;
+    color: #0056b3;
+}
+
+#report-section {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    /* Spacing between tables */
+}
+
+.report-table-container {
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    padding: 1.5rem;
+}
+
+.report-table-container h3 {
+    margin-top: 0;
+    margin-bottom: 1rem;
+    color: #333;
+}
+
+.report-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 1rem;
+    /* Spacing below the table */
+}
+
+.report-table th,
+.report-table td {
+    padding: 0.75rem;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+.report-table th {
+    background-color: #f0f0f0;
+    font-weight: bold;
+    color: #555;
+}
+
+.report-table tbody tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+.report-table tbody tr:last-child td {
+    border-bottom: none;
+    /* Remove border from the last row */
+}

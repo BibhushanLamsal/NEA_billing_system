@@ -1,0 +1,7 @@
+received from docs.khalt.com
+
+demo number: 980000000 0/1/2/3/4/5
+mpin: 1111
+otp: 987654
+
+test-admin.khalti.com for api keys sandbox/test, it expires, while logging in, use your actual email/phone_no and use 987654 as mpin for testing purposes.

@@ -1,0 +1,241 @@
+/* Common Styles */
+.common-styles {
+    padding: 2rem;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 2rem;
+    color: #0056b3;
+    font-size: 2rem;
+}
+
+.data-display-card {
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    padding: 1.5rem;
+    font-size: 1.1rem;
+}
+
+.data-display-card p {
+    margin-bottom: 0.75rem;
+    color: #333;
+}
+
+.data-display-card strong {
+    font-weight: bold;
+    margin-right: 0.5rem;
+}
+
+.data-value {
+    font-style: italic;
+    color: #555;
+}
+
+/*My bill styles */
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 1rem;
+}
+
+.data-table th,
+.data-table td {
+    padding: 0.75rem;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+.data-table th {
+    background-color: #f0f0f0;
+    font-weight: bold;
+    color: #555;
+}
+
+.data-table tbody tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+.data-table tbody tr:last-child td {
+    border-bottom: none;
+    /* Remove border from the last row */
+}
+
+.pay-now-button {
+    background-color: #28a745;
+    /* Green color */
+    color: white;
+    padding: 0.5rem 1rem;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.pay-now-button:hover {
+    background-color: #218838;
+}
+
+.no-data-message {
+    font-style: italic;
+    color: #777;
+    text-align: center;
+    padding: 1rem;
+}
+
+.paid-status {
+    font-style: italic;
+    color: green;
+    text-align: center;
+    padding: 1rem;
+}
+
+/* Common Styles */
+.common-styles {
+    padding: 2rem;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 2rem;
+    color: #0056b3;
+    font-size: 2rem;
+}
+
+.data-display-card {
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    padding: 1.5rem;
+    font-size: 1.1rem;
+}
+
+.data-display-card p {
+    margin-bottom: 0.75rem;
+    color: #333;
+}
+
+.data-display-card strong {
+    font-weight: bold;
+    margin-right: 0.5rem;
+}
+
+.data-value {
+    font-style: italic;
+    color: #555;
+}
+
+/*specific list styles */
+.contact-list {
+    list-style: none;
+    /* Removes default list style */
+    padding: 0;
+    /* Reset padding */
+}
+
+.contact-list li {
+    margin-bottom: 0.5rem;
+    /* Adds spacing to the list items */
+}
+
+.contact-list li strong {
+    display: inline-block;
+    min-width: 75px;
+    /* Minimum width so the text don't wrap */
+}
+
+/* Khalti Payment Page Specific Styles */
+
+/* Style the main container for the payment page */
+.payment-container {
+    max-width: 600px;
+    /* Limit the width for better readability */
+    margin: 2rem auto;
+    /* Center the container and add some margin */
+    padding: 2rem;
+    text-align: center;
+    /* Ensure dashboard button is centralised. */
+}
+
+/* Style the payment details card */
+.payment-details {
+    text-align: center;
+    /* Center the content within the card */
+}
+
+/* Style the "Pay with Khalti" button */
+.pay-button {
+    background-color: #5e44ff;
+    /* Khalti's primary brand color or similar */
+    color: white;
+    /* Text color */
+    padding: 1rem 2rem;
+    /* Button padding */
+    font-size: 1.2rem;
+    /* Button text size */
+    border: none;
+    /* Remove border */
+    border-radius: 5px;
+    /* Rounded corners */
+    cursor: pointer;
+    /* Change cursor to a pointer on hover */
+    transition: background-color 0.3s ease;
+    /* Smooth transition for hover effect */
+    margin-top: 1rem;
+    /* Add some space above the button */
+}
+
+.pay-button:hover {
+    background-color: #4a34d9;
+    /* Darken the color slightly on hover */
+}
+
+/* Improve appearance of bill information */
+.payment-details p {
+    font-size: 1.1rem;
+    /* Slightly larger font */
+    margin-bottom: 0.5rem;
+    /* Space below each line */
+}
+
+.payment-details .data-value {
+    font-weight: bold;
+    /* Emphasize the bill ID and amount */
+    color: #333;
+}
+
+.dashboard-button {
+    background-color: #007bff;
+    /* Blue color */
+    color: white;
+    /* Text color */
+    padding: 1rem 1.5rem;
+    /* Button padding */
+    font-size: 1.1rem;
+    /* Button text size */
+    border: none;
+    /* Remove border */
+    border-radius: 5px;
+    /* Rounded corners */
+    cursor: pointer;
+    /* Change cursor to a pointer on hover */
+    transition: background-color 0.3s ease;
+    /* Smooth transition for hover effect */
+    margin-top: 1rem;
+    /* Add some space above the button */
+    text-decoration: none;
+    display: inline-block;
+    /* important */
+}
+
+.button-group {
+    display: flex;
+    /* Enable Flexbox */
+    justify-content: center;
+    /* Distribute items evenly */
+    align-items: center;
+    /* Align items vertically in the center */
+    gap: 10px;
+    /* Add some space between the buttons */
+}

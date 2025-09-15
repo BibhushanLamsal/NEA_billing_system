@@ -1,0 +1,264 @@
+/* General Styling */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #1a1a1a;
+    /* Dark background */
+    color: #e0e0e0;
+    /* Light text for contrast */
+}
+
+h1,
+h2 {
+    margin: 0;
+    text-align: center;
+    color: #ffffff;
+    /* White for headings */
+}
+
+a {
+    text-decoration: none;
+    color: #ff6f61;
+    /* Coral color for links */
+}
+
+a:hover {
+    text-decoration: underline;
+    color: #ff3b2f;
+    /* Brighter coral on hover */
+}
+
+button {
+    padding: 12px 20px;
+    font-size: 16px;
+    background-color: #ff6f61;
+    /* Coral button background */
+    color: #ffffff;
+    /* White text */
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #ff3b2f;
+    /* Brighter coral on hover */
+}
+
+/* Login and Registration Styling */
+.login-container,
+.register-container {
+    max-width: 400px;
+    margin: 100px auto;
+    background: #2a2a2a;
+    /* Dark container background */
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+    /* Stronger shadow for depth */
+}
+
+.login-container form,
+.register-container form {
+    display: flex;
+    flex-direction: column;
+}
+
+.login-container h2,
+.register-container h2 {
+    margin-bottom: 20px;
+    color: #ff6f61;
+    /* Coral for headings */
+}
+
+input,
+select {
+    margin-bottom: 15px;
+    padding: 12px;
+    font-size: 16px;
+    border: 1px solid #444;
+    /* Darker border */
+    border-radius: 8px;
+    background-color: #333;
+    /* Dark input background */
+    color: #e0e0e0;
+    /* Light text */
+}
+
+input:focus,
+select:focus {
+    border-color: #ff6f61;
+    /* Coral focus border */
+    outline: none;
+}
+
+/* Header Styling */
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background: #2a2a2a;
+    /* Dark header background */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.header img {
+    height: 50px;
+    margin-right: 20px;
+}
+
+.header h1 {
+    font-size: 24px;
+    color: #ff6f61;
+    /* Coral for header text */
+}
+
+/* Dashboard Layout */
+.dashboard-container {
+    max-width: 1200px;
+    margin: 20px auto;
+    display: flex;
+    flex-direction: column;
+}
+
+.dashboard-header {
+    background: #2a2a2a;
+    /* Dark header */
+    color: #ffffff;
+    /* White text */
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.dashboard-header h1 {
+    margin: 0;
+}
+
+.dashboard-body {
+    display: flex;
+    margin-top: 20px;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 30%;
+    background: #2a2a2a;
+    /* Dark sidebar background */
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    border-radius: 8px;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar ul li {
+    margin-bottom: 15px;
+}
+
+.sidebar ul li button {
+    width: 100%;
+    text-align: left;
+    font-size: 16px;
+    background-color: #333;
+    /* Dark button background */
+    border: 1px solid #444;
+    /* Darker border */
+    padding: 12px;
+    border-radius: 8px;
+    color: #e0e0e0;
+    /* Light text */
+    transition: background-color 0.3s ease;
+}
+
+.sidebar ul li button:hover {
+    background-color: #444;
+    /* Slightly lighter on hover */
+}
+
+/* Main Section */
+.main-section {
+    width: 65%;
+    margin-left: 5%;
+    background: #2a2a2a;
+    /* Dark background */
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    border-radius: 8px;
+}
+
+.main-section h2 {
+    margin-bottom: 20px;
+    color: #ff6f61;
+    /* Coral for main section heading */
+}
+
+.table-container {
+    margin-top: 20px;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+table th,
+table td {
+    padding: 12px;
+    text-align: left;
+    border: 1px solid #444;
+    /* Darker border */
+}
+
+table th {
+    background: #333;
+    /* Dark header for table */
+    font-weight: bold;
+    color: #ffffff;
+    /* White text */
+}
+
+/* General Styles for Centering */
+.payment-container,
+.payment-success-container,
+.payment-error-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    /* Full viewport height */
+    text-align: center;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.payment-container {
+    background-color: #2a2a2a;
+    /* Dark background for the payment form */
+    border-radius: 12px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+    max-width: 500px;
+    width: 100%;
+}
+
+.payment-success-container,
+.payment-error-container {
+    background-color: #2a2a2a;
+    /* Dark background */
+    border-radius: 12px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+    max-width: 500px;
+    width: 100%;
+    padding: 20px;
+}
